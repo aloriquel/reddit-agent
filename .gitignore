@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+simulate.py
+test_gemini.py
+*.log

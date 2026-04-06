@@ -1,0 +1,5 @@
+praw
+python-dotenv
+requests
+schedule
+jinja2
